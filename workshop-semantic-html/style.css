@@ -12,6 +12,20 @@ body {
     padding-inline: 1rem;
 }
 
+.site-nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+    padding-left: 0;
+    list-style: none;
+}
+
+.site-nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+}
+
 .country-list > li {
     margin-bottom: 0.5rem;
 }
@@ -20,4 +34,21 @@ body {
     padding: 1rem;
     border: 1px solid #78909c;
     border-radius: 0.75rem;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.galeria figure {
+    margin: 0;
+}
+
+.galeria img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
 }
